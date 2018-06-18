@@ -7,7 +7,9 @@
 * [TensorFlow 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#tensorflow-%EC%84%A4%EC%B9%98)
 * [Keras 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#keras-%EC%84%A4%EC%B9%98%ED%95%84%EC%9A%94-%EC%8B%9C)
 
-# [기계학습 이론](https://github.com/teoac/DeepLearningOnJetson/wiki/Study-on-Machine-Learning)
+# 기계학습 이론
+* [모두를 위한 머신러닝/딥러닝 동영상 강의(홍콩 과기대 김성훈 교수)](http://hunkim.github.io/ml/)
+* [딥러닝 공부방법 from 남세동](https://www.facebook.com/dgtgrad
 
 # [기계학습 프레임워크 비교](https://github.com/teoac/DeepLearningOnJetson/wiki/Comparison-among-ML-Frameworks)
 
