@@ -1,4 +1,4 @@
-# 초기화면 (https://github.com/teoac/DeepLearningOnJetson/wiki)
+# [초기화면](https://github.com/teoac/DeepLearningOnJetson/wiki)
 
 # [개발환경 설정](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development)
 
