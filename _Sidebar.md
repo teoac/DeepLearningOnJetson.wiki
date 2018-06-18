@@ -1,5 +1,3 @@
-# [초기화면](https://github.com/teoac/DeepLearningOnJetson/wiki)
-
 # 개발환경 설정
 * [OS 및 기본 SW 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#os-%EB%B0%8F-%EA%B8%B0%EB%B3%B8-sw-%EC%84%A4%EC%B9%98)
 * [AirSim 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#airsim-%EC%84%A4%EC%B9%98)
