@@ -1,6 +1,11 @@
 # [초기화면](https://github.com/teoac/DeepLearningOnJetson/wiki)
 
-# [개발환경 설정](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development)
+# 개발환경 설정
+* [OS 및 기본 SW 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#os-%EB%B0%8F-%EA%B8%B0%EB%B3%B8-sw-%EC%84%A4%EC%B9%98)
+* [AirSim 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#airsim-%EC%84%A4%EC%B9%98)
+* [Jetson TX2 개발을 위한 Jetpack / NVcaffe / DIGITS 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#jetson-tx2-%EA%B0%9C%EB%B0%9C%EC%9D%84-%EC%9C%84%ED%95%9C-jetpack--nvcaffe--digits-%EC%84%A4%EC%B9%98)
+* [TensorFlow 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#tensorflow-%EC%84%A4%EC%B9%98)
+* [Keras 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#keras-%EC%84%A4%EC%B9%98%ED%95%84%EC%9A%94-%EC%8B%9C)
 
 # [기계학습 이론](https://github.com/teoac/DeepLearningOnJetson/wiki/Study-on-Machine-Learning)
 
