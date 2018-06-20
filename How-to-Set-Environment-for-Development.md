@@ -64,6 +64,11 @@ sudo dpkg -i google-chrome-stable_current_amd64.deb
 
 # AirSim 설치
 * [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
+* 만약 Jetpack을 먼저 설치해서 arm64 아키텍쳐와 관련된 패키지들이 설치 되었다면 아래 명령을 수행하여 이를 삭제한다.
+  ```
+  sudo dkpg --force-architecture --remove-architecture arm64
+  sudo apt-get -f install
+  ```
 
 
 # Jetson TX2 개발을 위한 Jetpack / NVcaffe / DIGITS 설치
