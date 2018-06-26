@@ -10,7 +10,7 @@ DeepLearningOnJetson 위키에 오신 것을 환영합니다.
 * [Keras 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#keras-%EC%84%A4%EC%B9%98%ED%95%84%EC%9A%94-%EC%8B%9C)
 
 # TrailNet 따라하기
-* [Docker-engine 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
+* [Docker-engine 및 NVIDIA-docker v1.0 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
 * [Nvidia-docker v1.0 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-NVIDIA-docker-1.0)
 * [redtail Docker 설치](https://github.com/NVIDIA-Jetson/redtail/wiki/testing-in-sim
 
