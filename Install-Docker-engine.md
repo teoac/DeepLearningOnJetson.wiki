@@ -20,7 +20,7 @@
   ```
   sudo apt-get update
   ```
-* 아래 명령서 실행
+* 아래 명령 실행
   ```
   sudo apt-get install linux-image-extra-$(uname -r)
   ```
