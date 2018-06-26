@@ -26,10 +26,9 @@
   sudo nvidia-docker-plugin
   ```
 * 본 터미널창으로 돌아와서 contailner 생성
-  * `redtail/tools/simulation` 폴더로 이동 
   * 아래 명령어 실행
     ```
-    sudo ./run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir] 
+    sudo ./redtail/tools/simulation/run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir] 
     ```
     * `container_name` container 이름 (예: `redtail-sim`)
     * `host_data_dir` 호스트에서 container를 마운트하기 위한 디렉토리 전체경로 (예: `/data`)
