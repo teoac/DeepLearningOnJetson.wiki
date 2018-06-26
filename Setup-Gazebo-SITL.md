@@ -1,7 +1,16 @@
+* [QGroundControl 참고사이트](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html)
+* [조이스틱 설정 참고사이트](https://github.com/NVIDIA-Jetson/redtail/wiki/GCSSetup)
 * [redtail Docker 참고사이트](https://github.com/NVIDIA-Jetson/redtail/wiki/testing-in-sim)
 
 ***
 
+* GCS(QGroundControl) 설치
+  * [다운로드](https://s3-us-west-2.amazonaws.com/qgroundcontrol/latest/QGroundControl.AppImage)
+  * 아래 명령어 실행
+    ```
+    chmod +x ./QGroundControl.AppImage
+    ```
+  * 해당 파일 실행
 * Docker 이미지 빌드
   * [다운로드 TensorRT 3.0.4 for Ubuntu 16.04 and CUDA 9.0 tar package](https://developer.nvidia.com/nvidia-tensorrt3-download)
   * redtail 이미지 빌드
