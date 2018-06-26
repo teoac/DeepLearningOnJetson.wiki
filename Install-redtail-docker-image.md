@@ -25,4 +25,14 @@
     * `container_name` container 이름 (예: `redtail-sim`)
     * `host_data_dir` 호스트에서 container를 마운트하기 위한 디렉토리 전체경로 (예: `/data_host`)
     * `container_data_dir` host_data_dir가 매핑될 디렉토리 전체경로 (예: `/data_container`)
-    
+* 구성요소(component) 빌드
+  ```
+  ./build_redtail.sh /data_host/src/redtail
+  ./build_redtail.sh /data_container/src/redtail
+  ```
+* 구성요소 실행
+  * Gazebo 실행
+    ```
+    cd ~/px4/Firmware/
+    make posix_sitl_default gazebo
+    ```
