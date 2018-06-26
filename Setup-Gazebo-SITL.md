@@ -35,9 +35,14 @@
     cd ~/px4/Firmware/
     make posix_sitl_default gazebo
     ```
-  * master url 확인
   * 새로운 터미널창에서 MAVROS 실행
     ```
     cd ${CATKIN_WS}/
     roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557" gcs_url:="udp://@172.17.0.1"
+    ```
+  * 새로운 터미널창에서 redtail 구성요소 실행
+    ```
+    cd ${CATKIN_WS}/
+    rosrun joy joy_node _dev:=/dev/input/js0 _autorepeat_rate:=30 &
+    rosrun px4_controller px4_controller_node _altitude_gain:=2
     ```
