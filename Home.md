@@ -11,6 +11,8 @@ DeepLearningOnJetson 위키에 오신 것을 환영합니다.
 
 # TrailNet 따라하기
 * [Docker-engine 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
+* [Nvidia-docker v1.0 설치](https://github.com/NVIDIA/nvidia-docker/tree/1.0)
+* [redtail Docker 설치](https://github.com/NVIDIA-Jetson/redtail/wiki/testing-in-sim
 
 # 기계학습 이론
 * [모두를 위한 머신러닝/딥러닝 동영상 강의(홍콩 과기대 김성훈 교수)](http://hunkim.github.io/ml/)
