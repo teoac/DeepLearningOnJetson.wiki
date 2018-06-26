@@ -1,4 +1,6 @@
-* [참고사이트](https://linoxide.com/linux-how-to/install-docker-engine-ubuntu-16-04-lts-xenial/)
+* [Docker-engine 참고사이트](https://linoxide.com/linux-how-to/install-docker-engine-ubuntu-16-04-lts-xenial/)
+* [NVIDIA-docker v1.0 참고사이트](https://github.com/NVIDIA/nvidia-docker/tree/1.0)
+<br/>
 * 최신 패키지 리스트 받기
   ```
   sudo apt-get update
@@ -23,4 +25,13 @@
 * Docker-engine 설치
   ```
   sudo apt-get install docker-engine
+  ```
+* NVIDIA-docker 설치
+  ```
+  # Install nvidia-docker and nvidia-docker-plugin
+  wget -P /tmp https://github.com/NVIDIA/nvidia-docker/releases/download/v1.0.1/nvidia-docker_1.0.1-1_amd64.deb
+  sudo dpkg -i /tmp/nvidia-docker*.deb && rm /tmp/nvidia-docker*.deb
+
+  # Test nvidia-smi
+  sudo nvidia-docker run --rm nvidia/cuda nvidia-smi
   ```
