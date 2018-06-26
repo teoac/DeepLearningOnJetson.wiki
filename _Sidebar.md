@@ -5,6 +5,11 @@
 * [TensorFlow 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#tensorflow-%EC%84%A4%EC%B9%98)
 * [Keras 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#keras-%EC%84%A4%EC%B9%98%ED%95%84%EC%9A%94-%EC%8B%9C)
 
+# TrailNet 따라하기
+* [Docker-engine 및 NVIDIA-docker v1.0 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
+* [redtail Docker 기반 Gazebo 시뮬레이션 환경 구성](https://github.com/teoac/DeepLearningOnJetson/wiki/Setup-Gazebo-SITL)
+* [Gazebo SITL 실행](https://github.com/teoac/DeepLearningOnJetson/wiki/Running-Gazebo-
+
 # 기계학습 이론
 * [모두를 위한 머신러닝/딥러닝 동영상 강의(홍콩 과기대 김성훈 교수)](http://hunkim.github.io/ml/)
 * [딥러닝 공부방법 from 남세동](https://www.facebook.com/dgtgrad)
