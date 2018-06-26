@@ -45,6 +45,7 @@
     ```
   * 새로운 터미널창에서 MAVROS 실행
     ```
+    sudo ./redtail/tools/simulation/run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir] 
     cd ${CATKIN_WS}/
     roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557" gcs_url:="udp://@172.17.0.1"
     ```
