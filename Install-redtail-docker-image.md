@@ -36,3 +36,8 @@
     cd ~/px4/Firmware/
     make posix_sitl_default gazebo
     ```
+  * MAVROS 실행
+    ```
+    cd ${CATKIN_WS}/
+    roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557" gcs_url:="udp://@172.17.0.1"
+    ```
