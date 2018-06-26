@@ -12,6 +12,10 @@
     ```
     sudo docker images
     ```
+* 백그라운드에서 아래 명령어 실행
+  ```
+  sudo nvidia-docker-plugin
+  ```
 * contailner 생성
   * `redtail/tools/simulation` 폴더로 이동 
   * 아래 명령어 실행
