@@ -7,8 +7,10 @@ DeepLearningOnJetson 위키에 오신 것을 환영합니다.
 * [AirSim 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#airsim-%EC%84%A4%EC%B9%98)
 * [Jetson TX2 개발을 위한 Jetpack / NVcaffe / DIGITS 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#jetson-tx2-%EA%B0%9C%EB%B0%9C%EC%9D%84-%EC%9C%84%ED%95%9C-jetpack--nvcaffe--digits-%EC%84%A4%EC%B9%98)
 * [TensorFlow 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#tensorflow-%EC%84%A4%EC%B9%98)
-* [Docker-engine 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
 * [Keras 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#keras-%EC%84%A4%EC%B9%98%ED%95%84%EC%9A%94-%EC%8B%9C)
+
+# TrailNet 따라하기
+* [Docker-engine 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
 
 # 기계학습 이론
 * [모두를 위한 머신러닝/딥러닝 동영상 강의(홍콩 과기대 김성훈 교수)](http://hunkim.github.io/ml/)
