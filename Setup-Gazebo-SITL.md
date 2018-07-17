@@ -3,6 +3,11 @@
 * [redtail Docker 참고사이트](https://github.com/NVIDIA-Jetson/redtail/wiki/testing-in-sim)
 
 ***
+* NVIDIA-Jetson/redtail 클론
+  * github 클론하기
+    ```
+    git clone https://github.com/NVIDIA-Jetson/redtail
+    ```
 
 * GCS(QGroundControl) 설치
   * [다운로드](https://s3-us-west-2.amazonaws.com/qgroundcontrol/latest/QGroundControl.AppImage)
