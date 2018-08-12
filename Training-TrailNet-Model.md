@@ -1,2 +1,1 @@
-* Please refer the below link.
-  [link](https://github.com/NVIDIA-Jetson/redtail/wiki/Models)
+* Please refer the [link](https://github.com/NVIDIA-Jetson/redtail/wiki/Models).
