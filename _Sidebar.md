@@ -11,8 +11,8 @@
 * [Gazebo SITL 실행](https://github.com/teoac/DeepLearningOnJetson/wiki/Running-Gazebo-SITL)
 * [TrailNet 모델 학습](https://github.com/teoac/DeepLearningOnJetson/wiki/Training-TrailNet-Model)
 
-# 기계학습 이론
-* [모두를 위한 머신러닝/딥러닝 동영상 강의(홍콩 과기대 김성훈 교수)](http://hunkim.github.io/ml/)
+# 딥러닝 이론
+* [홍콩 과기대 김성훈 교수](http://hunkim.github.io/ml/)
 
 # 기계학습 프레임워크 비교
 * [딥러닝 프레임워크 비교](https://www.slideshare.net/JunyiSong1/ss-75552936)
