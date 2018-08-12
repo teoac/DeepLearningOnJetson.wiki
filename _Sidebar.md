@@ -9,6 +9,7 @@
 * [Docker-engine 및 NVIDIA-docker v1.0 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
 * [redtail Docker 기반 Gazebo 시뮬레이션 환경 구성](https://github.com/teoac/DeepLearningOnJetson/wiki/Setup-Gazebo-SITL)
 * [Gazebo SITL 실행](https://github.com/teoac/DeepLearningOnJetson/wiki/Running-Gazebo-SITL)
+* [TrailNet 모델 학습](https://github.com/teoac/DeepLearningOnJetson/wiki/Training-TrailNet-Model)
 
 # 기계학습 이론
 * [모두를 위한 머신러닝/딥러닝 동영상 강의(홍콩 과기대 김성훈 교수)](http://hunkim.github.io/ml/)
