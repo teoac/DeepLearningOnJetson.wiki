@@ -24,7 +24,7 @@ DeepLearningOnJetson 위키에 오신 것을 환영합니다.
 * [Keras](https://keras.io/)
   * [Keras 개요](https://www.slideshare.net/madvirus/keras-intro)
 * [Caffe](http://caffe.berkeleyvision.org/)
-* [Deeplearning4j](https://deeplearning4j.org/kr/compare-dl4j-torch7-pylearn)
+* [Deeplearning4j](https://deeplearning4j.org)
 
 # 우분투 초보자를 위한 기초
 * [Ubuntu 기본 명령어](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#ubuntu-%EA%B8%B0%EB%B3%B8-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%B0%B8%EA%B3%A0)
