@@ -33,7 +33,7 @@ sudo apt-get install nvidia-396
 ```
 
 ## Docker CE 설치
-[[참고](https://docs.docker.com/install/linux/docker-ce/ubuntu/)]
+[[참고 사이트](https://docs.docker.com/install/linux/docker-ce/ubuntu/)]
 * Repository 셋업
   * 패키지 인덱스 업데이트
   ```
@@ -66,7 +66,7 @@ sudo apt-get install nvidia-396
   ```
 
 ## virtualenv 설치 및 활용 방법
-[[참고](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
+[[참고 사이트](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
 * pip 및 Virtualenv 설치
   ```
   sudo apt-get install python-pip python-dev python-virtualenv
