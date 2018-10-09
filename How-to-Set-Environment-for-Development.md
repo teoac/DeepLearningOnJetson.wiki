@@ -103,7 +103,7 @@ sudo apt-get install nvidia-396
   pycharm-community
   ```
 
-
+***
 # AirSim 설치
 * [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
 * 만약 Jetpack을 먼저 설치해서 arm64 아키텍쳐와 관련된 패키지들이 설치 되었다면 아래 명령을 수행하여 이를 삭제한다.
@@ -112,7 +112,7 @@ sudo apt-get install nvidia-396
   sudo apt-get -f install
   ```
 
-
+***
 # Jetson TX2 개발을 위한 Jetpack / NVcaffe / DIGITS 설치
 ## Jetpack 설치
 * cuDNN 설치
@@ -254,7 +254,7 @@ sudo apt-get install nvidia-396
     ```
     제대로 실행된 것을 확인하려면 웹에서 0.0.0.0:5000 으로 접속
 
-
+***
 # TensorFlow 설치
 ## NVIDIA Driver / CUDA / cuDNN 설치 확인
 * NVIDIA Driver v3.84이상 설치여부 확인하기
@@ -322,7 +322,7 @@ sudo apt-get install nvidia-396
     ```
   * `Hello, TensorFlow!` 출력되는 지 확인
 
-
+***
 # Keras 설치(필요 시)
 * 설치 안내 원본: https://keras.io/#installation
 * HDF5, h5py 설치하기
