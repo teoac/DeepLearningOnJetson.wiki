@@ -9,7 +9,7 @@
   * 'Device for boot loader installation'에서는 Ubuntu를 설치하는 드라이브를 선택한다.
 * 설치가 완료되면 Ubuntu에서 한글입력이 가능하도록 설정한다.<br />http://hochulshin.com/ubuntu-1604-hangul/
 
-## 업데이트 옵션 변경 및 초기 업데이트
+## 업데이트 옵션 변경 및 초기 업그레이드
 * System Setting > Software & Updates > Updates 로 이동
 * 안정적인 시스템 운용을 위해 Unsupported updates (xenial-backports) 체크 해제
 ```
@@ -65,7 +65,8 @@ sudo apt-get install nvidia-396
   sudo docker run --rm hello-world
   ```
 
-## virtualenv 설치 및 활용 방법 [[참고](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
+## virtualenv 설치 및 활용 방법
+[[참고](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
 * pip 및 Virtualenv 설치
   ```
   sudo apt-get install python-pip python-dev python-virtualenv
