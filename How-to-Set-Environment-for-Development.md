@@ -82,8 +82,9 @@ sudo pkill -SIGHUP dockerd
 ```
 * 설치 검증
 ```
-sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
+sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 ```
+cuda
 
 ## virtualenv 설치 및 활용 방법
 [[참고 사이트](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
