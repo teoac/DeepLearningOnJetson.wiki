@@ -24,12 +24,46 @@ wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current_amd64.deb
 ```
 
-## 그래픽 드라이버 설치 (2018.10.09. 현재 최신버전 396.54)
+## 그래픽 드라이버 설치
+(2018.10.09. 현재 최신버전 396.54)
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
 sudo apt-get install nvidia-396
 ```
+
+## Docker CE 설치
+[[참고](https://docs.docker.com/install/linux/docker-ce/ubuntu/)]
+* Repository 셋업
+  * 패키지 인덱스 업데이트
+  ```
+  sudo apt-get update
+  ```
+  * https 기반 repository의 apt 설치를 인가하기 위한 패키지 설치
+  ```
+  sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
+  ```
+  * Docker 공식 GPG key 추가
+  ```
+  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+  ```
+  * 안정적인 repository를 설정한다.
+  ```
+  sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+  ```
+* Docker CE 설치
+  * 패키지 인덱스 업데이트
+  ```
+  sudo apt-get update
+  ```
+  * 최신 버전 Docker CE 설치
+  ```
+  sudo apt-get install docker-ce
+  ```
+  * 'hello-world' 이미지를 통해서 설치 검증
+  ```
+  sudo docker run --rm hello-world
+  ```
 
 ## virtualenv 설치 및 활용 방법 [[참고](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
 * pip 및 Virtualenv 설치
