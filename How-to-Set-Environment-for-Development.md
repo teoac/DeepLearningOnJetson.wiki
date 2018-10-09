@@ -66,8 +66,8 @@ sudo apt-get install nvidia-396
   ```
 
 ## NVIDIA-Docker v2.0 설치
-[[참고 사이트1](https://github.com/NVIDIA/nvidia-docker)\
-[[참고 사이트2](http://haanjack.github.io/docker/2017/12/01/nvidia-docker-ngc.html)
+[[참고 사이트1](https://github.com/NVIDIA/nvidia-docker)]
+[[참고 사이트2](http://haanjack.github.io/docker/2017/12/01/nvidia-docker-ngc.html)]
 * 패키지 repository 추가
 ```
 curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -
