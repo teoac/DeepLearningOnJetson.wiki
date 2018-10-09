@@ -34,11 +34,10 @@ sudo dpkg -i google-chrome-stable_current_amd64.deb
 ```
 
 ## 그래픽 드라이버 설치
-(2018.10.09. 현재 최신버전 396.54)
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
-sudo apt-get install nvidia-396
+sudo apt-get install nvidia-384
 ```
 
 ## Docker CE 설치
