@@ -4,6 +4,7 @@
 * 데스크탑용 우분투를 다운로드한다.<br />https://www.ubuntu.com/download/desktop
 * 우분투 설치를 위해 USB를 부팅가능하도록 만든다.<br />https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows?_ga=2.252068618.2004108082.1514558137-364398367.1514558137#0
 * USB로 부팅하여 설치를 진행한다.
+  * 'Installation type'에너 'Something else'를 선택한다.
   * 설치할 때 '/boot' 영역은 500MB, 'Swap' 영역은 32GB, '/' 영역은 50GB, '/home' 영역은 드라이브의 나머지를 할당한다.
   * 'Device for boot loader installation'에서는 Ubuntu를 설치하는 드라이브를 선택한다.
 * 설치가 완료되면 Ubuntu에서 한글입력이 가능하도록 설정한다.<br />http://hochulshin.com/ubuntu-1604-hangul/
