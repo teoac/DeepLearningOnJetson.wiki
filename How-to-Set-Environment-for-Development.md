@@ -65,6 +65,26 @@ sudo apt-get install nvidia-396
   sudo docker run --rm hello-world
   ```
 
+## NVIDIA-Docker v2.0 설치
+[[참고 사이트1](https://github.com/NVIDIA/nvidia-docker)\
+[[참고 사이트2](http://haanjack.github.io/docker/2017/12/01/nvidia-docker-ngc.html)
+* 패키지 repository 추가
+```
+curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+sudo apt-get update
+```
+* NVIDIA-docker v2.0 설치
+```
+sudo apt-get install -y nvidia-docker2
+sudo pkill -SIGHUP dockerd
+```
+* 설치 검증
+```
+docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
+```
+
 ## virtualenv 설치 및 활용 방법
 [[참고 사이트](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
 * pip 및 Virtualenv 설치
