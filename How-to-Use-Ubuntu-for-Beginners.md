@@ -116,13 +116,13 @@
 
 # 우분투에서 조이스틱 설정하기
 * 조이스틱 관련 패키지 설치하기
-```
-sudo apt-get joystick
-```
+  ```
+  sudo apt-get joystick
+  ```
 * 각 축과 버튼들의 값이 올라오는 지 확인하기
-```
-jstest /dev/input/js0
-```
+  ```
+  jstest /dev/input/js0
+  ```
 * 조이스틱 USB ID 확인하기
   * 아래의 명령어를 통해 연결된 USB 장비들의 명칭과 16진수로 표현된 ID를 확인할 수 있다.
     ```
@@ -131,8 +131,30 @@ jstest /dev/input/js0
 
 # 시간대 설정 [[참고](https://www.tuwlab.com/ece/28472)]
 * RTC를 Local Time으로 변경
-```
-timedatectl set-local-rtc 1
-```
+  ```
+  timedatectl set-local-rtc 1
+  ```
 * 재부팅 후에도 변경사항이 적용될 수 있도록 /etc/default/rcS를 텍스트 에디터로 UTC=no 추가(혹은 수정)
 * 시각 재설정 후 재부팅
+
+# Chrome 설치
+* 아래 명령어를 터미널 창에서 수행한다.
+  ```
+  wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+  sudo dpkg -i google-chrome-stable_current_amd64.deb
+  ```
+
+# git 설치
+* GitHub, Unreal Engine, AirSim 등을 활용하기 위하여 우분투에 git을 설치한다.
+  ```
+  sudo apt-get update
+  sudo apt-get install git
+  ```
+
+# Pycharm 설치
+* Python IDE로 유명한 Pycharm을 설치한다. (markdown도 지원하는 plugin이 공개되어 github 사용에도 유리하다.)
+* 터미널 창에서 아래와 같이 입력하여 설치한다. [참고사이트](https://www.jetbrains.com/help/pycharm/install-and-set-up-pycharm.html#linux)
+  ```
+  sudo snap install pycharm-community --classic
+  pycharm-community
+  ```
