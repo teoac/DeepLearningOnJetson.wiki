@@ -107,7 +107,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   sudo docker run -it --runtime=nvidia --name tensorflow -v /home/teoac/extStrg1:/data nvcr.io/nvidia/tensorflow:18.07-py3
   ```
 * 설치여부 확인
-  * 가산환경 활성화 여부 확인 후 `python` 실행
+  * `python` 실행
   * 아래 명령어 코딩
     ```
     import tensorflow as tf
