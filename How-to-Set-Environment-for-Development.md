@@ -88,27 +88,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 ```
 
 ## virtualenv 설치 및 활용 방법
-[[참고 사이트](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
-* pip 및 Virtualenv 설치
-  ```
-  sudo apt-get install python-pip python-dev python-virtualenv
-  sudo apt-get install python3-pip python3-dev python-virtualenv
-  ```
-
-* 가상환경(virtual environment) 생성 (루트 디렉토리 에서 실행하기)
-  ```
-  virtualenv ENVNAME --python=python3.5
-  ```
-
-* 가상환경 활성화
-  ```
-  source ENVNAME/bin/activate
-  ```
-
-* 가상환경 비활성화
-  ```
-  deactivate
-  ```
+[[바로가기](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#virtualenv-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0-%EC%B0%B8%EA%B3%A0)]
 
 ## git 설치
 * GitHub, Unreal Engine, AirSim 등을 활용하기 위하여 우분투에 git을 설치한다.
