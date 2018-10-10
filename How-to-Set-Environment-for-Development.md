@@ -9,14 +9,7 @@
   * 'Device for boot loader installation'에서는 Ubuntu를 설치하는 드라이브를 선택한다.
 * 설치가 완료되면 Ubuntu에서 한글입력이 가능하도록 설정한다. [[참고 사이트](http://hochulshin.com/ubuntu-1604-hangul/)]
 
-## 시간대 설정
-[[참고 사이트](https://www.tuwlab.com/ece/28472)]
-* RTC를 Local Time으로 변경
-```
-timedatectl set-local-rtc 1
-```
-* 재부팅 후에도 변경사항이 적용될 수 있도록 /etc/default/rcS를 텍스트 에디터로 UTC=no 추가(혹은 수정)
-* 시각 재설정 후 재부팅
+## 시간대 설정하기 [링크](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%EC%8B%9C%EA%B0%84%EB%8C%80-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0)
 
 ## 업데이트 옵션 변경 및 초기 업그레이드
 * System Setting > Software & Updates > Updates 로 이동
