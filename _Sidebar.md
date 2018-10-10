@@ -17,7 +17,7 @@
 * [시간대 설정](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%EC%8B%9C%EA%B0%84%EB%8C%80-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0)
 * [.deb 파일을 통한 설치 방법](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#deb-%ED%8C%8C%EC%9D%BC%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)
 * [하드 자동으로 마운트시키기](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%ED%95%98%EB%93%9C-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A7%88%EC%9A%B4%ED%8A%B8%EC%8B%9C%ED%82%A4%EA%B8%B0)
-* [우분투에서 조이스틱 설정](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%EC%9A%B0%EB%B6%84%ED%88%AC%EC%97%90%EC%84%9C-%EC%A1%B0%EC%9D%B4%EC%8A%A4%ED%8B%B1-%EC%84%A4%EC%A0%95)
+* [조이스틱 설정](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%EC%A1%B0%EC%9D%B4%EC%8A%A4%ED%8B%B1-%EC%84%A4%EC%A0%95)
 * [virtualenv 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#virtualenv-%EC%84%A4%EC%B9%98-%EC%B0%B8%EA%B3%A0)
 * [git 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#git-%EC%84%A4%EC%B9%98)
 * [Chrome 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#git-%EC%84%A4%EC%B9%98)
