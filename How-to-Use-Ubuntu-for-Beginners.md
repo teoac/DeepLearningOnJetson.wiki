@@ -76,7 +76,7 @@
   sudo pip intstall virtualenv
   sudo pip3 intstall virtualenv
   ```
-*  가상환경(virtual environment) 생성하기
+* 가상환경(virtual environment) 생성하기
   ```
   virtualenv ENVNAME
   virtualenv -p /usr/bin/python3 ENVNAME
