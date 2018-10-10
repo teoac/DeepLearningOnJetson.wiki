@@ -33,3 +33,4 @@ DeepLearningOnJetson 위키에 오신 것을 환영합니다.
 * [virtualenv 설치하기](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#virtualenv-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0-%EC%B0%B8%EA%B3%A0)
 * [하드 자동으로 마운트시키기](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%ED%95%98%EB%93%9C-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A7%88%EC%9A%B4%ED%8A%B8%EC%8B%9C%ED%82%A4%EA%B8%B0)
 * [우분투에서 조이스틱 설정하기](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%EC%9A%B0%EB%B6%84%ED%88%AC%EC%97%90%EC%84%9C-%EC%A1%B0%EC%9D%B4%EC%8A%A4%ED%8B%B1-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+* [시간대 설정](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%EC%8B%9C%EA%B0%84%EB%8C%80-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0)
