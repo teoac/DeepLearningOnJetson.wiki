@@ -128,3 +128,11 @@ jstest /dev/input/js0
     ```
     lsusb
     ```
+
+# 시간대 설정 [[참고](https://www.tuwlab.com/ece/28472)]
+* RTC를 Local Time으로 변경
+```
+timedatectl set-local-rtc 1
+```
+* 재부팅 후에도 변경사항이 적용될 수 있도록 /etc/default/rcS를 텍스트 에디터로 UTC=no 추가(혹은 수정)
+* 시각 재설정 후 재부팅
