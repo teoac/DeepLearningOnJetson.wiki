@@ -1,4 +1,4 @@
-# 개발환경 설정
+# 개발환경 구축
 * [OS 및 기본 SW 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#os-%EB%B0%8F-%EA%B8%B0%EB%B3%B8-sw-%EC%84%A4%EC%B9%98)
 * [DIGITS 개발환경 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#digits-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95-%EB%8F%84%EC%BB%A4-%EA%B8%B0%EB%B0%98)
 * [TensorFlow 개발환경 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#tensorflow-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95-%EB%8F%84%EC%BB%A4-%EA%B8%B0%EB%B0%98)
