@@ -20,13 +20,6 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
-## Chrome 설치
-아래 명령어를 터미널 창에서 수행한다.
-```
-wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
-sudo dpkg -i google-chrome-stable_current_amd64.deb
-```
-
 ## 그래픽 드라이버 설치
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
@@ -86,21 +79,6 @@ sudo pkill -SIGHUP dockerd
 ```
 sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 ```
-
-## git 설치
-* GitHub, Unreal Engine, AirSim 등을 활용하기 위하여 우분투에 git을 설치한다.
-  ```
-  sudo apt-get update
-  sudo apt-get install git
-  ```
-
-## Pycharm 설치
-* Python IDE로 유명한 Pycharm을 설치한다. (markdown도 지원하는 plugin이 공개되어 github 사용에도 유리하다.)
-* 터미널 창에서 아래와 같이 입력하여 설치한다. [참고사이트](https://www.jetbrains.com/help/pycharm/install-and-set-up-pycharm.html#linux)
-  ```
-  sudo snap install pycharm-community --classic
-  pycharm-community
-  ```
 
 ***
 # DIGITS 개발환경 구축 (도커 기반)
