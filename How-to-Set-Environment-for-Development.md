@@ -87,9 +87,6 @@ sudo pkill -SIGHUP dockerd
 sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 ```
 
-## virtualenv 설치 및 활용 방법
-[[바로가기](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#virtualenv-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0-%EC%B0%B8%EA%B3%A0)]
-
 ## git 설치
 * GitHub, Unreal Engine, AirSim 등을 활용하기 위하여 우분투에 git을 설치한다.
   ```
@@ -106,8 +103,26 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
 
 ***
+# DIGITS 개발환경
+* 아래 명령어를 통해 NVIDIA에서 제공하는 DIGITS 기반 학습환경 컨테이너 생성
+  ```
+  sudo docker run --runtime=nvidia --name digits -d -p 5000:5000 -v /home/teoac/extStrg1:/data nvcr.io/nvidia/digits:18.08
+  ```
+* 포트 5000으로 연결해놓았으므로 Chrome 등을 통해서 0.0.0.0:5000에 접속
+* 주요 명령어 정리
+  ```
+  sudo docker stop digits # 컨테이너 중지
+  sudo docker start digits # 컨테이너 시작
+  sudo docker exec -it digits bash # 컨테이너 내부 쉘 명령 창
+  ```
+
+***
 # AirSim 설치
 * [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
+* NVIDIA-Docker 기반으로 AirSim을 위한 GPU 활용이 가능한 컨테이너 생성
+  ```
+  sudo docker run -it --runtime=nvidia --name airsim -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
+  ```
 * 만약 Jetpack을 먼저 설치해서 arm64 아키텍쳐와 관련된 패키지들이 설치 되었다면 아래 명령을 수행하여 이를 삭제한다.
   ```
   sudo dkpg --force-architecture --remove-architecture arm64
