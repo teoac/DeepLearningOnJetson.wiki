@@ -171,19 +171,6 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     ```
 
 ***
-# AirSim 설치
-* [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
-* NVIDIA-Docker 기반으로 AirSim을 위한 GPU 활용이 가능한 컨테이너 생성
-  ```
-  sudo docker run -it --runtime=nvidia --name airsim -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
-  ```
-* 만약 Jetpack을 먼저 설치해서 arm64 아키텍쳐와 관련된 패키지들이 설치 되었다면 아래 명령을 수행하여 이를 삭제한다.
-  ```
-  sudo dkpg --force-architecture --remove-architecture arm64
-  sudo apt-get -f install
-  ```
-
-***
 # Jetson TX2 개발을 위한 Jetpack 설치
 * 컨테이너 생성
   ```
@@ -214,3 +201,17 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     sudo dkpg --force-architecture --remove-architecture arm64
     sudo apt-get -f install
     ```
+
+
+***
+# AirSim 설치
+* [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
+* NVIDIA-Docker 기반으로 AirSim을 위한 GPU 활용이 가능한 컨테이너 생성
+  ```
+  sudo docker run -it --runtime=nvidia --name airsim -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
+  ```
+* 만약 Jetpack을 먼저 설치해서 arm64 아키텍쳐와 관련된 패키지들이 설치 되었다면 아래 명령을 수행하여 이를 삭제한다.
+  ```
+  sudo dkpg --force-architecture --remove-architecture arm64
+  sudo apt-get -f install
+  ```
