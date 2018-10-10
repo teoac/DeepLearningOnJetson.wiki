@@ -103,7 +103,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
 
 ***
-# DIGITS 개발환경
+# DIGITS 개발환경 구축 (도커 기반)
 * [NVIDIA GPU CLOUD](https://ngc.nvidia.com/registry/)에 로그인
   * 가입 후 개인 API Key를 얻어야 각종 도커 이미지를 다운로드할 수 있다.
   * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
@@ -120,7 +120,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
 
 ***
-# TensorFlow 설치
+# TensorFlow 개발환경 구축 (도커 기반)
 * [NVIDIA GPU CLOUD](https://ngc.nvidia.com/registry/)에 로그인
   * 가입 후 개인 API Key를 얻어야 각종 도커 이미지를 다운로드할 수 있다.
   * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
@@ -138,6 +138,11 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     print(sess.run(hello))
     ```
   * `Hello, TensorFlow!` 출력되는 지 확인
+* 주요 명령어 정리
+  ```
+  sudo docker stop tensorflow # 컨테이너 중지
+  sudo docker start tensorflow # 컨테이너 시작
+  ```
 * tensorflow:18.08-py3 이미지에 포함된 내용
   * Note: Container image 18.08-py2 contains Python 2.7; 18.08-py3 contains Python 3.5.
   * NVIDIA CUDA 9.0.176 (see Errata section and 2.1) including CUDA® Basic Linear Algebra Subroutines library™ (cuBLAS) 9.0.425
