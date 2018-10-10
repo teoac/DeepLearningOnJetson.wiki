@@ -104,6 +104,8 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 
 ***
 # DIGITS 개발환경
+* [NVIDIA GPU CLOUD](https://ngc.nvidia.com/registry/)에 로그인
+** 가입 후 개인 API Key를 얻어야 각종 도커 이미지를 다운로드할 수 있다.
 * 아래 명령어를 통해 NVIDIA에서 제공하는 DIGITS 기반 학습환경 컨테이너 생성
   ```
   sudo docker run --runtime=nvidia --name digits -d -p 5000:5000 -v /home/teoac/extStrg1:/data nvcr.io/nvidia/digits:18.08
