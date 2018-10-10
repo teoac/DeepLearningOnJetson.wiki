@@ -188,6 +188,14 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
   sudo docker run -it --runtime=nvidia --name airsim -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
   ```
+* Unreal Engine Github 복제
+  ```
+  git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
+  ```
+* sudo 설치 ([컨테이너 내에서 sudo를 사용하기 위함](http://yongho1037.tistory.com/720))
+  ```
+  apt-get udpate && apt-get install -y sudo
+  ```
 * 만약 Jetpack을 먼저 설치해서 arm64 아키텍쳐와 관련된 패키지들이 설치 되었다면 아래 명령을 수행하여 이를 삭제한다.
   ```
   sudo dkpg --force-architecture --remove-architecture arm64
