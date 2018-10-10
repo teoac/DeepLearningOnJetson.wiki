@@ -104,7 +104,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
 * 아래 명령어를 통해 NVIDIA에서 제공하는 TensorFlow 기반 학습환경 컨테이너 생성
   ```
-  sudo docker run -it --runtime=nvidia --name tensorflow -v /home/teoac/extStrg1:/data nvcr.io/nvidia/tensorflow:18.08-py3
+  sudo docker run -it --runtime=nvidia --name tensorflow -v /home/teoac/extStrg1:/data nvcr.io/nvidia/tensorflow:18.07-py3
   ```
 * 설치여부 확인
   * 가산환경 활성화 여부 확인 후 `python` 실행
@@ -121,18 +121,18 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   sudo docker stop tensorflow # 컨테이너 중지
   sudo docker start tensorflow # 컨테이너 시작
   ```
-* tensorflow:18.08-py3 이미지에 포함된 내용
-  * Note: Container image 18.08-py2 contains Python 2.7; 18.08-py3 contains Python 3.5.
+* tensorflow:18.07-py3 이미지에 포함된 내용
+  * Note: Container image 18.07-py2 contains Python 2.7; 18.07-py3 contains Python 3.5.
   * NVIDIA CUDA 9.0.176 (see Errata section and 2.1) including CUDA® Basic Linear Algebra Subroutines library™ (cuBLAS) 9.0.425
-  * NVIDIA CUDA® Deep Neural Network library™ (cuDNN) 7.2.1
+  * NVIDIA CUDA® Deep Neural Network library™ (cuDNN) 7.1.4
   * NCCL 2.2.13 (optimized for NVLink™ )
   * Horovod™ 0.12.1
   * OpenMPI™ 3.0.0
-  * TensorBoard 1.9.0
+  * TensorBoard 1.8.0
   * MLNX_OFED 3.4
-  * OpenSeq2Seq v0.5 at commit 83e96551.
+  * OpenSeq2Seq v0.4 at commit 98ad236a.
   * TensorRT 4.0.1
-  * DALI 0.1.2 Beta
+  * DALI 0.1 Beta
 * Keras 환경이 TensorFlow 컨테이너에 아래 절차에 따라 설치 (virtualenv 환경 가정)
   * 설치 안내 원본: https://keras.io/#installation
   * HDF5, h5py 설치하기
@@ -154,8 +154,8 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
   sudo docker run -it --runtime=nvidia --name jetpack -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
   ```
-* 최신 버전(3.2 L4T)을 다운로드 받는다. [링크](https://developer.nvidia.com/embedded/jetpack)
-  * JetPaqck 3.2 L4T 기준 설명
+* 최신 버전(3.3 L4T)을 다운로드 받는다. [링크](https://developer.nvidia.com/embedded/jetpack)
+  * JetPaqck 3.3 L4T 기준 설명
   * HOST PC 설치 항목
     * Tegra Graphics Debugger v2.5
     * NVIDIA System Profiler v4.0
@@ -168,13 +168,13 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     * VisionWorks 1.6
     * CUDA Toolkit 9.0
     * Compile CUDA Samples 9.0
-    * cuDNN Package 7.0
-    * TensorRT 3.0
+    * cuDNN Package 7.1.5
+    * TensorRT 4.0 GA
     * OpenCV 3.3.1
     * Multimedia API package 28.2
-* [설치안내 링크](https://docs.nvidia.com/jetpack-l4t/index.html#developertools/mobile/jetpack/l4t/3.2/jetpack_l4t_install.htm)에 따라 설치한다.
-  * Jetpack을 설치하고 나면 `sudo apt-get update` 수행 시에 오류가 발생한다. 이는 JetPack이 Jetson TX2를 지원하기 위해서 arm64를 지원하도록 ppa를 지정했기 때문으로 보인다. 아직 이 문제는 해결되지 않았으나 NVIDIA에서는 기능상 문제는 없다고 얘기하고 있다. [참고](https://devtalk.nvidia.com/default/topic/1002140/jetson-tx2/apt-get-update-errors/post/5163362/#5163362)
-  * arm64 아키텍쳐와 관련된 설정들을 삭제하기 위해서 아래 명령어를 실행한다.
+* [설치안내 링크](https://docs.nvidia.com/jetpack-l4t/index.html#jetpack/3.3/install.htm)에 따라 설치한다.
+  * Jetpack을 설치하고 나면 `sudo apt-get update` 수행 시에 오류가 발생할 수 있다. 이는 JetPack이 Jetson TX2를 지원하기 위해서 arm64를 지원하도록 ppa를 지정했기 때문으로 보인다. 아직 이 문제는 해결되지 않았으나 NVIDIA에서는 기능상 문제는 없다고 얘기하고 있다. [참고](https://devtalk.nvidia.com/default/topic/1002140/jetson-tx2/apt-get-update-errors/post/5163362/#5163362)
+  * 위 문제를 해결하려면 arm64 아키텍쳐와 관련된 설정들을 삭제하기 위해서 아래 명령어를 실행한다.
     ```
     sudo dkpg --force-architecture --remove-architecture arm64
     sudo apt-get -f install
