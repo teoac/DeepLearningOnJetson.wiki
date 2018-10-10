@@ -155,6 +155,20 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   * OpenSeq2Seq v0.5 at commit 83e96551.
   * TensorRT 4.0.1
   * DALI 0.1.2 Beta
+* Keras 환경이 TensorFlow 컨테이너에 아래 절차에 따라 설치 (virtualenv 환경 가정)
+  * 설치 안내 원본: https://keras.io/#installation
+  * HDF5, h5py 설치하기
+    ```
+    (ENVNAME) pip3 install h5py
+    ```
+  * Graphviz, pydot 설치
+    ```
+    (ENVNAME) pip3 install graphviz pydot
+    ```
+  * Keras 설치
+    ```
+    (ENVNAME) pip3 install keras
+    ```
 
 ***
 # AirSim 설치
@@ -310,19 +324,3 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     ./digits-devserver
     ```
     제대로 실행된 것을 확인하려면 웹에서 0.0.0.0:5000 으로 접속
-
-***
-# Keras 설치(필요 시)
-* 설치 안내 원본: https://keras.io/#installation
-* HDF5, h5py 설치하기
-  ```
-  (ENVNAME) pip3 install h5py
-  ```
-* Graphviz, pydot 설치
-  ```
-  (ENVNAME) pip3 install graphviz pydot
-  ```
-* Keras 설치
-  ```
-  (ENVNAME) pip3 install keras
-  ```
