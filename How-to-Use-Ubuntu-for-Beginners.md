@@ -58,37 +58,20 @@
   sudo apt-cache show PACKAGENAME
   ```
 
-# .deb 파일 설치하기
+# 시간대 설정 [[참고](https://www.tuwlab.com/ece/28472)]
+* RTC를 Local Time으로 변경
+  ```
+  timedatectl set-local-rtc 1
+  ```
+* 재부팅 후에도 변경사항이 적용될 수 있도록 /etc/default/rcS를 텍스트 에디터로 UTC=no 추가(혹은 수정)
+* 시각 재설정 후 재부팅
+
+# .deb 파일을 통한 설치 방법
 * .deb 파일이 있는 디렉토리로 이동하여 아래 명령어 실행
   ```
   sudo dpkg -i FILENAME.deb
   ```
 * 파일명이 복잡할 경우에는 파일명을 대충 입력하고 Tab키를 누르면 자동완성기능을 활용할 수 있다.
-
-# virtualenv 설치하기 [[참고](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
-* pip 설치
-  ```
-  sudo apt-get install python-pip
-  sudo apt-get install python3-pip
-  ```
-* pip를 통해 virtualenv 설치하기
-  ```
-  sudo pip intstall virtualenv
-  sudo pip3 intstall virtualenv
-  ```
-* 가상환경(virtual environment) 생성하기
-  ```
-  virtualenv ENVNAME
-  virtualenv -p /usr/bin/python3 ENVNAME
-  ```
-* 가상환경 활성화
-  ```
-  source ENVNAME/bin/activate
-  ```
-* 가상환경 비활성화
-  ```
-  deactivate
-  ```
 
 # 하드 자동으로 마운트시키기
 * 하드드라이브 설치 후 확인
@@ -114,7 +97,7 @@
   df -h
   ```
 
-# 우분투에서 조이스틱 설정하기
+# 우분투에서 조이스틱 설정
 * 조이스틱 관련 패키지 설치하기
   ```
   sudo apt-get joystick
@@ -129,19 +112,29 @@
     lsusb
     ```
 
-# 시간대 설정 [[참고](https://www.tuwlab.com/ece/28472)]
-* RTC를 Local Time으로 변경
+# virtualenv 설치 [[참고](https://gist.github.com/Geoyi/d9fab4f609e9f75941946be45000632b)]
+* pip 설치
   ```
-  timedatectl set-local-rtc 1
+  sudo apt-get install python-pip
+  sudo apt-get install python3-pip
   ```
-* 재부팅 후에도 변경사항이 적용될 수 있도록 /etc/default/rcS를 텍스트 에디터로 UTC=no 추가(혹은 수정)
-* 시각 재설정 후 재부팅
-
-# Chrome 설치
-* 아래 명령어를 터미널 창에서 수행한다.
+* pip를 통해 virtualenv 설치하기
   ```
-  wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
-  sudo dpkg -i google-chrome-stable_current_amd64.deb
+  sudo pip intstall virtualenv
+  sudo pip3 intstall virtualenv
+  ```
+* 가상환경(virtual environment) 생성하기
+  ```
+  virtualenv ENVNAME
+  virtualenv -p /usr/bin/python3 ENVNAME
+  ```
+* 가상환경 활성화
+  ```
+  source ENVNAME/bin/activate
+  ```
+* 가상환경 비활성화
+  ```
+  deactivate
   ```
 
 # git 설치
@@ -149,6 +142,13 @@
   ```
   sudo apt-get update
   sudo apt-get install git
+  ```
+
+# Chrome 설치
+* 아래 명령어를 터미널 창에서 수행한다.
+  ```
+  wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+  sudo dpkg -i google-chrome-stable_current_amd64.deb
   ```
 
 # Pycharm 설치
