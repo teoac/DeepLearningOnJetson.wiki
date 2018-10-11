@@ -207,7 +207,16 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 * Unreal Engine 4.18 소스코드 복사 및 컴파일
   ```
   git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
+  cd UnrealEngin
   ./Setup.sh
   ./GenerateProjectFiles.sh
   make
+  ```
+* AirSim 1.2 소스코드 복사 및 컴파일
+  ```
+  cd ..
+  git clone https://github.com/Microsoft/AirSim.git
+  cd AirSim
+  ./setup.sh
+  ./build.sh
   ```
