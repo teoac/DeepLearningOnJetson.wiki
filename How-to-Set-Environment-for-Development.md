@@ -189,7 +189,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
   apt-get udpate
   apt-get install -y sudo
-  sudo apt-get install -y git tzdata
+  sudo apt-get install -y git tzdata wget
   ```
 * 사용자(예제에서는 airsim) 추가
   ```
