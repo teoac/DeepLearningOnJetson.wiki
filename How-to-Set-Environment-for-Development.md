@@ -124,9 +124,9 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     ```
   * 아래 명령어로 Jupyter Notebook 실행
     ```
-    jupyter notebook --allow-root --ip 0.0.0.0 --NotebookApp.token=''
+    jupyter notebook --allow-root --ip 0.0.0.0
     ```
-  * 컨테이너 외부 브라우져에서 0.0.0.0:8888에 접속
+  * 컨테이너 외부 브라우져에서 0.0.0.0:8888에 접속 또는 Pycharm 등을 이용해서 Jupyter Notebook 파일 만들어서 해당 서버주소 입력
 * 주요 명령어 정리
   ```
   sudo docker stop tensorflow # 컨테이너 중지
