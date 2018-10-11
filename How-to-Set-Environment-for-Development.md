@@ -193,10 +193,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
 * 사용자(예제에서는 airsim) 추가
   ```
-  useradd -ms /bin/bash airsim && \
-  echo "airsim:airsim" | chpasswd && \
-  adduser airsim sudo && \
-  echo "airsim ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
+  useradd -ms /bin/bash airsim && echo "airsim:airsim" | chpasswd && adduser airsim sudo && echo "airsim ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
   ```
 * 폴더 이동 후 권한 변경
   ```
