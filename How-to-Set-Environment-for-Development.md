@@ -87,7 +87,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
 * 아래 명령어를 통해 NVIDIA에서 제공하는 DIGITS 기반 학습환경 컨테이너 생성
   ```
-  sudo docker run --runtime=nvidia --name digits -d -p 5000:5000 -v /home/teoac/extStrg1:/data nvcr.io/nvidia/digits:18.08
+  sudo docker run --runtime=nvidia --name digits -d -p 5000:5000 -v [Source Directory]:[Target Directory] nvcr.io/nvidia/digits:18.08
   ```
 * 포트 5000으로 연결해놓았으므로 Chrome 등을 통해서 0.0.0.0:5000에 접속
 * 주요 명령어 정리
@@ -104,7 +104,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
 * 아래 명령어를 통해 NVIDIA에서 제공하는 TensorFlow 기반 학습환경 컨테이너 생성
   ```
-  sudo docker run -it --runtime=nvidia --name tensorflow -v /home/teoac/extStrg1:/data nvcr.io/nvidia/tensorflow:18.07-py3
+  sudo docker run -it --runtime=nvidia --name tensorflow -v [Source Directory]:[Target Directory] -p 8888:8888 nvcr.io/nvidia/tensorflow:18.07-py3
   ```
 * 설치여부 확인
   * `python` 실행
@@ -116,6 +116,17 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     print(sess.run(hello))
     ```
   * `Hello, TensorFlow!` 출력되는 지 확인
+* Jupyter Notebook 사용 방법
+  * 컨테이너 내부에서 Jupyter Notebook 설치
+    ```
+    python3 -m pip install --upgrade pip
+    python3 -m pip install jupyter
+    ```
+  * 아래 명령어로 Jupyter Notebook 실행
+    ```
+    jupyter notebook --allow-root --ip 0.0.0.0 --NotebookApp.token=''
+    ```
+  * 컨테이너 외부 브라우져에서 0.0.0.0:8888에 접속
 * 주요 명령어 정리
   ```
   sudo docker stop tensorflow # 컨테이너 중지
@@ -133,20 +144,6 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   * OpenSeq2Seq v0.4 at commit 98ad236a.
   * TensorRT 4.0.1
   * DALI 0.1 Beta
-* Keras 환경이 TensorFlow 컨테이너에 아래 절차에 따라 설치 (virtualenv 환경 가정)
-  * 설치 안내 원본: https://keras.io/#installation
-  * HDF5, h5py 설치하기
-    ```
-    (ENVNAME) pip3 install h5py
-    ```
-  * Graphviz, pydot 설치
-    ```
-    (ENVNAME) pip3 install graphviz pydot
-    ```
-  * Keras 설치
-    ```
-    (ENVNAME) pip3 install keras
-    ```
 
 ***
 # Jetson TX2 개발을 위한 Jetpack 설치
@@ -182,11 +179,11 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 
 
 ***
-# AirSim 설치
+# AirSim 설치 (아직 잘 되지 않음. 구축 중)
 * [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
 * NVIDIA-Docker 기반으로 AirSim을 위한 GPU 활용이 가능한 컨테이너 생성
   ```
-  sudo docker run -it --runtime=nvidia --name airsim -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
+  sudo docker run -it --runtime=nvidia --name airsim -v [Source Directory]:[Target Directory] nvidia/cuda:9.0-base-ubuntu16.04
   ```
 * Unreal Engine Github 복제
   ```
