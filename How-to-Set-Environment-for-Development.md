@@ -189,12 +189,29 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
   git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
   ```
-* sudo 설치 ([컨테이너 내에서 sudo를 사용하기 위함](http://yongho1037.tistory.com/720))
+* sudo 및 기타 패키지 설치 ([컨테이너 내에서 sudo를 사용하기 위함](http://yongho1037.tistory.com/720))
   ```
-  apt-get udpate && apt-get install -y sudo
+  apt-get udpate
+  apt-get install -y sudo
+  sudo apt-get install -y git tzdata
   ```
-* 만약 Jetpack을 먼저 설치해서 arm64 아키텍쳐와 관련된 패키지들이 설치 되었다면 아래 명령을 수행하여 이를 삭제한다.
+* 사용자(예제는 airsim) 추가
   ```
-  sudo dkpg --force-architecture --remove-architecture arm64
-  sudo apt-get -f install
+  useradd -ms /bin/bash airsim && \
+  echo "airsim:airsim" | chpasswd && \
+  adduser airsim sudo && \
+  echo "airsim ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
+  ```
+* 폴더 이동 후 권한 변경 및 Unreal Engine 4.18 소스코드 복사
+  ```
+  cd home/airsim
+  chown -R airsim: /home/airsim/UnrealEngine
+  su airsim
+  git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
+  ```
+* 컴파일
+  ```
+  ./Setup.sh
+  ./GenerateProjectFiles.sh
+  make
   ```
