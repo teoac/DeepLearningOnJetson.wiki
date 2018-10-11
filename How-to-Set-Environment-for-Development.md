@@ -185,32 +185,28 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
   sudo docker run -it --runtime=nvidia --name airsim -v [Source Directory]:[Target Directory] nvidia/cuda:9.0-base-ubuntu16.04
   ```
-* Unreal Engine Github 복제
-  ```
-  git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
-  ```
 * sudo 및 기타 패키지 설치 ([컨테이너 내에서 sudo를 사용하기 위함](http://yongho1037.tistory.com/720))
   ```
   apt-get udpate
   apt-get install -y sudo
   sudo apt-get install -y git tzdata
   ```
-* 사용자(예제는 airsim) 추가
+* 사용자(예제에서는 airsim) 추가
   ```
   useradd -ms /bin/bash airsim && \
   echo "airsim:airsim" | chpasswd && \
   adduser airsim sudo && \
   echo "airsim ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
   ```
-* 폴더 이동 후 권한 변경 및 Unreal Engine 4.18 소스코드 복사
+* 폴더 이동 후 권한 변경
   ```
   cd home/airsim
   chown -R airsim: /home/airsim/UnrealEngine
   su airsim
+  ```
+* Unreal Engine 4.18 소스코드 복사 및 컴파일
+  ```
   git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
-  ```
-* 컴파일
-  ```
   ./Setup.sh
   ./GenerateProjectFiles.sh
   make
