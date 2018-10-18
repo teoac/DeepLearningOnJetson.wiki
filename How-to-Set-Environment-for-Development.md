@@ -184,7 +184,6 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 * Unreal Engine 4.18 소스코드 복사 및 컴파일
   ```  
   git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
-  chown -R airsim: /home/airsim/UnrealEngine #폴더 소유권 변경(사용자 추가 후 계정을 변경한 후에 복사했다면 생략 가능)
   cd UnrealEngine
   ./Setup.sh
   ./GenerateProjectFiles.sh
