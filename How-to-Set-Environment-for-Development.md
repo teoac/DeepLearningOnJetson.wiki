@@ -179,24 +179,8 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
 
 
 ***
-# AirSim 설치 (아직 잘 되지 않음. 구축 중)
+# AirSim 설치
 * [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
-* NVIDIA-Docker 기반으로 AirSim을 위한 GPU 활용이 가능한 컨테이너 생성
-  ```
-  sudo docker run -it --runtime=nvidia --name airsim -v [Source Directory]:[Target Directory] nvidia/cuda:9.0-base-ubuntu16.04
-  ```
-* sudo 및 기타 패키지 설치 ([컨테이너 내에서 sudo를 사용하기 위함](http://yongho1037.tistory.com/720))
-  ```
-  apt-get udpate
-  apt-get install -y sudo
-  sudo apt-get install -y git tzdata wget
-  ```
-* 사용자(예제에서는 airsim) 추가
-  ```
-  useradd -ms /bin/bash airsim && echo "airsim:airsim" | chpasswd && adduser airsim sudo && echo "airsim ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
-  su airsim #사용자 변경(root->airsim)
-  cd home/airsim
-  ```
 * Unreal Engine 4.18 소스코드 복사 및 컴파일
   ```  
   git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
