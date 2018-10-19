@@ -166,7 +166,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   ```
 
 ***
-# Jetson TX2 개발을 위한 Jetpack 설치 (아직 잘 되지 않음. 구축 중)
+# Jetson TX2 개발을 위한 Jetpack 설치 (도커 환경에서 설치하기 위해 시험 중. 아직 되지 않음.)
 * 컨테이너 생성
   ```
   sudo docker run -it --runtime=nvidia --name jetpack -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
