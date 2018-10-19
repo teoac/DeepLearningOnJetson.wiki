@@ -2,8 +2,9 @@
 * [OS 및 기본 SW 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#os-%EB%B0%8F-%EA%B8%B0%EB%B3%B8-sw-%EC%84%A4%EC%B9%98)
 * [DIGITS 개발환경 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#digits-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95-%EB%8F%84%EC%BB%A4-%EA%B8%B0%EB%B0%98)
 * [TensorFlow 개발환경 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#tensorflow-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95-%EB%8F%84%EC%BB%A4-%EA%B8%B0%EB%B0%98)
-* [Jetson TX2 개발을 위한 Jetpack 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#jetson-tx2-%EA%B0%9C%EB%B0%9C%EC%9D%84-%EC%9C%84%ED%95%9C-jetpack-%EC%84%A4%EC%B9%98)
 * [AirSim 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#airsim-%EC%84%A4%EC%B9%98)
+* [Jetson TX2 개발을 위한 Jetpack 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#jetson-tx2-%EA%B0%9C%EB%B0%9C%EC%9D%84-%EC%9C%84%ED%95%9C-jetpack-%EC%84%A4%EC%B9%98)
+
 
 # TrailNet 따라하기
 * [Docker-engine 및 NVIDIA-docker v1.0 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
