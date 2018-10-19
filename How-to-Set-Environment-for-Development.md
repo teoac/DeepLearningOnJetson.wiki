@@ -15,10 +15,11 @@
 ## 업데이트 옵션 변경 및 초기 업그레이드
 * System Setting > Software & Updates > Updates 로 이동
 * 안정적인 시스템 운용을 위해 Unsupported updates (xenial-backports) 체크 해제
-```
-sudo apt-get update
-sudo apt-get upgrade
-```
+* 터미널창 명령
+  ```
+  sudo apt-get update
+  sudo apt-get upgrade
+  ```
 
 ## 그래픽 드라이버 설치
 ```
@@ -80,13 +81,14 @@ sudo pkill -SIGHUP dockerd
 sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
 * [NVIDIA GPU CLOUD](https://ngc.nvidia.com/registry/)에 로그인
-```
-sudo docker login nvcr.io
-Username: $oauthtoken
-Password: NGC에 가입하면 얻을 수 있는 API Key 입력
-```
   * 가입 후 개인 API Key를 얻어야 각종 도커 이미지를 다운로드할 수 있다.
   * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
+  * 터미널창 명령
+  ```
+  sudo docker login nvcr.io
+  Username: $oauthtoken
+  Password: NGC에 가입하면 얻을 수 있는 API Key 입력
+  ```
 
 
 ***
