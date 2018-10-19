@@ -77,7 +77,7 @@ sudo pkill -SIGHUP dockerd
 ```
 * 설치 검증
 ```
-sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
+sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
 
 ***
