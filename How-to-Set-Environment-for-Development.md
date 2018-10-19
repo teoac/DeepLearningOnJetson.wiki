@@ -174,7 +174,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 # Jetson TX2 개발을 위한 Jetpack 설치 (도커 환경에서 설치하기 위해 시험 중. 아직 되지 않음.)
 * 컨테이너 생성
   ```
-  sudo docker run -it --runtime=nvidia --name jetpack -v /home/teoac/extStrg1/docker_airsim:/airsim nvidia/cuda:9.0-base-ubuntu16.04
+  sudo docker run -it --runtime=nvidia --name jetpack -v [Source Directory]:[Target Directory] nvidia/cuda:9.0-base-ubuntu16.04
   ```
 * 최신 버전(3.3 L4T)을 다운로드 받는다. [링크](https://developer.nvidia.com/embedded/jetpack)
   * JetPaqck 3.3 L4T 기준 설명
