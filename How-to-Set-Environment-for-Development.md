@@ -107,9 +107,6 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 
 ***
 # TensorFlow 개발환경 구축 (도커 기반)
-* [NVIDIA GPU CLOUD](https://ngc.nvidia.com/registry/)에 로그인
-  * 가입 후 개인 API Key를 얻어야 각종 도커 이미지를 다운로드할 수 있다.
-  * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
 * 아래 명령어를 통해 NVIDIA에서 제공하는 TensorFlow 기반 학습환경 컨테이너 생성
   ```
   sudo docker run -it --runtime=nvidia --name tensorflow -v [Source Directory]:[Target Directory] -p 8888:8888 nvcr.io/nvidia/tensorflow:18.07-py3
