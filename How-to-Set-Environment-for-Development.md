@@ -146,6 +146,26 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
   * DALI 0.1 Beta
 
 ***
+# AirSim 설치
+* [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
+* Unreal Engine 4.18 소스코드 복사 및 컴파일
+  ```  
+  git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
+  cd UnrealEngine
+  ./Setup.sh
+  ./GenerateProjectFiles.sh
+  make
+  ```
+* AirSim 1.2 소스코드 복사 및 컴파일
+  ```
+  cd ..
+  git clone https://github.com/Microsoft/AirSim.git
+  cd AirSim
+  ./setup.sh
+  ./build.sh
+  ```
+
+***
 # Jetson TX2 개발을 위한 Jetpack 설치 (아직 잘 되지 않음. 구축 중)
 * 컨테이너 생성
   ```
@@ -176,24 +196,3 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.2-base nvidia-smi
     sudo dkpg --force-architecture --remove-architecture arm64
     sudo apt-get -f install
     ```
-
-
-***
-# AirSim 설치
-* [GitHub Mirosoft/AirSim 참고](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
-* Unreal Engine 4.18 소스코드 복사 및 컴파일
-  ```  
-  git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git
-  cd UnrealEngine
-  ./Setup.sh
-  ./GenerateProjectFiles.sh
-  make
-  ```
-* AirSim 1.2 소스코드 복사 및 컴파일
-  ```
-  cd ..
-  git clone https://github.com/Microsoft/AirSim.git
-  cd AirSim
-  ./setup.sh
-  ./build.sh
-  ```
