@@ -60,6 +60,31 @@ sudo apt-get install nvidia-410
   ```
   sudo docker run --rm hello-world
   ```
+* Docker 이미지, 컨테이너 설치 폴더 변경 [[참고 사이트](https://docs.docker.com/config/daemon/systemd/#start-automatically-at-system-boot)]
+  * Docker 서비스 중지 및 폴더 생성
+  ```
+  sudo serviece docker stop
+  mkdir DIR_DOCKER
+  ```
+  * Docker daemon 설정 파일 생성(또는 수정)
+  ```
+  sudo gedit /etc/docker/daemon.json
+  ```
+  * 아래 구문 추가
+  ```
+  {
+    "data-root": "DIR_DOCKER",
+    "storage-driver": "overlay"
+  }
+  ```
+  * Docker 서비스 재실행
+  ```
+  sudo service docker start
+  ```
+  * 확인
+  ```
+  sudo lsof | grep DIR_DOCKER
+  ```
 
 ## NVIDIA-Docker v2.0 설치
 [[참고 사이트1](https://github.com/NVIDIA/nvidia-docker)]
