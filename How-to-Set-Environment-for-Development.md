@@ -9,7 +9,7 @@
   * 'Device for boot loader installation'에서는 Ubuntu를 설치하는 드라이브를 선택한다.
 
 ## 한글입력
-* [참고 사이트](http://hochulshin.com/ubuntu-1604-hangul/)
+[참고 사이트](http://hochulshin.com/ubuntu-1604-hangul/)
 
 ## 시간대 설정하기
 [바로가기](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Use-Ubuntu-for-Beginners#%EC%8B%9C%EA%B0%84%EB%8C%80-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0)
