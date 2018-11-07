@@ -169,6 +169,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   ```
   sudo docker stop tensorflow # 컨테이너 중지
   sudo docker start tensorflow # 컨테이너 시작
+  sudo docker exec tensorflow jupyter notebook --allow-root --ip 0.0.0.0 # Jupyter Notebook 바로 실행
   ```
 * tensorflow:18.07-py3 이미지에 포함된 내용
   * Note: Container image 18.07-py2 contains Python 2.7; 18.07-py3 contains Python 3.5.
