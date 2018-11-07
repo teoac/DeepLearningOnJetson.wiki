@@ -62,31 +62,6 @@ sudo apt-get install nvidia-410
   ```
   sudo docker run --rm hello-world
   ```
-* Docker 이미지, 컨테이너 설치 폴더 변경 [[참고 사이트](https://docs.docker.com/config/daemon/systemd/#start-automatically-at-system-boot)]
-  * Docker 서비스 중지 및 폴더 생성
-  ```
-  sudo serviece docker stop
-  mkdir DIR_DOCKER
-  ```
-  * Docker daemon 설정 파일 생성(또는 수정)
-  ```
-  sudo gedit /etc/docker/daemon.json
-  ```
-  * 아래 구문 추가
-  ```
-  {
-    "data-root": "DIR_DOCKER",
-    "storage-driver": "overlay"
-  }
-  ```
-  * Docker 서비스 재실행
-  ```
-  sudo service docker start
-  ```
-  * 확인
-  ```
-  sudo lsof | grep DIR_DOCKER
-  ```
 
 ## NVIDIA-Docker v2.0 설치
 [[참고 사이트1](https://github.com/NVIDIA/nvidia-docker)]
@@ -107,6 +82,32 @@ sudo pkill -SIGHUP dockerd
 ```
 sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
+* Docker 이미지, 컨테이너 설치 폴더 변경 [[참고 사이트](https://docs.docker.com/config/daemon/systemd/#start-automatically-at-system-boot)]
+  * Docker 서비스 중지 및 폴더 생성
+  ```
+  sudo serviece docker stop
+  mkdir DIR_DOCKER
+  ```
+  * Docker daemon 설정 파일 생성(또는 수정)
+  ```
+  sudo gedit /etc/docker/daemon.json
+  ```
+  * 아래 구문 추가
+  ```
+  {
+    "data-root": "DIR_DOCKER",
+    "storage-driver": "overlay"
+    # including nvidia code
+  }
+  ```
+  * Docker 서비스 재실행
+  ```
+  sudo service docker start
+  ```
+  * 확인
+  ```
+  sudo lsof | grep DIR_DOCKER
+  ```
 * [NVIDIA GPU CLOUD](https://ngc.nvidia.com/registry/)에 로그인
   * 가입 후 개인 API Key를 얻어야 각종 도커 이미지를 다운로드할 수 있다.
   * 해당 컴퓨터로 1회 해놓으면 향후 별도 로그인은 불필요하다.
