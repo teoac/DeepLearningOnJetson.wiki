@@ -96,23 +96,16 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   ```
   {
     "data-root": "DIR_DOCKER",
-    "storage-driver": "overlay"
-    # including nvidia code
-  }
-  ```
-    * 예제
-    ```
-    {
-      "data-root": "/home/teoac/data/docker",
-      "storage-driver": "overlay",
+    "storage-driver": "overlay",
+    "storage-driver": "overlay",
       "runtimes": {
         "nvidia": {
             "path": "nvidia-container-runtime",
             "runtimeArgs": [] 
         }
       }
-    }
-    ```
+  }
+  ```
   * Docker 서비스 재실행
   ```
   sudo service docker start
