@@ -97,7 +97,6 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   {
     "data-root": "DIR_DOCKER",
     "storage-driver": "overlay",
-    "storage-driver": "overlay",
       "runtimes": {
         "nvidia": {
             "path": "nvidia-container-runtime",
