@@ -142,7 +142,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 # TensorFlow 개발환경 구축 (도커 기반)
 * 아래 명령어를 통해 NVIDIA에서 제공하는 TensorFlow 기반 학습환경 컨테이너 생성
   ```
-  sudo docker run -it --runtime=nvidia --name tensorflow -v [Source Directory]:[Target Directory] -p 8888:8888 nvcr.io/nvidia/tensorflow:18.10-py3
+  sudo docker run -it --runtime=nvidia --name tensorflow -v [Source Directory]:[Target Directory] -p 8888:8888 nvcr.io/nvidia/tensorflow:18.11-py3
   ```
 * 설치여부 확인
   * `python` 실행
@@ -171,18 +171,6 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   sudo docker start tensorflow # 컨테이너 시작
   sudo docker exec tensorflow jupyter notebook --allow-root --ip 0.0.0.0 # Jupyter Notebook 바로 실행
   ```
-* tensorflow:18.07-py3 이미지에 포함된 내용
-  * Note: Container image 18.07-py2 contains Python 2.7; 18.07-py3 contains Python 3.5.
-  * NVIDIA CUDA 9.0.176 (see Errata section and 2.1) including CUDA® Basic Linear Algebra Subroutines library™ (cuBLAS) 9.0.425
-  * NVIDIA CUDA® Deep Neural Network library™ (cuDNN) 7.1.4
-  * NCCL 2.2.13 (optimized for NVLink™ )
-  * Horovod™ 0.12.1
-  * OpenMPI™ 3.0.0
-  * TensorBoard 1.8.0
-  * MLNX_OFED 3.4
-  * OpenSeq2Seq v0.4 at commit 98ad236a.
-  * TensorRT 4.0.1
-  * DALI 0.1 Beta
 
 ***
 # AirSim 설치
@@ -206,25 +194,8 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 
 ***
 # Jetson TX2 개발을 위한 Jetpack 설치
-* 최신 버전(3.3 L4T)을 다운로드 받는다. [링크](https://developer.nvidia.com/embedded/jetpack)
-  * JetPaqck 3.3 L4T 기준 설명
-  * HOST PC 설치 항목
-    * Tegra Graphics Debugger v2.5
-    * NVIDIA System Profiler v4.0
-    * JetPack Documentation 3.2
-    * DevTools Documentation 3.2
-    * OpenCV 3.3.1
-    * Vision Works 1.6
-    * CUDA Toolkit 9.0
-  * Jetson TX2 설치 항목
-    * VisionWorks 1.6
-    * CUDA Toolkit 9.0
-    * Compile CUDA Samples 9.0
-    * cuDNN Package 7.1.5
-    * TensorRT 4.0 GA
-    * OpenCV 3.3.1
-    * Multimedia API package 28.2
-* [설치안내 링크](https://docs.nvidia.com/jetpack-l4t/index.html#jetpack/3.3/install.htm)에 따라 설치한다.
+* 최신 버전(4.1.1 L4T)을 다운로드 받는다. [링크](https://developer.nvidia.com/embedded/jetpack)
+* [설치안내 링크](https://docs.nvidia.com/jetson/archives/jetpack-archived/jetpack-411/index.html#jetpack/4.1.1/install.htm%3FTocPath%3D_____3)에 따라 설치한다.
   * Jetpack을 설치하고 나면 `sudo apt-get update` 수행 시에 오류가 발생할 수 있다. 이는 JetPack이 Jetson TX2를 지원하기 위해서 arm64를 지원하도록 ppa를 지정했기 때문으로 보인다. 아직 이 문제는 해결되지 않았으나 NVIDIA에서는 기능상 문제는 없다고 얘기하고 있다. [참고](https://devtalk.nvidia.com/default/topic/1002140/jetson-tx2/apt-get-update-errors/post/5163362/#5163362)
   * 위 문제를 해결하려면 arm64 아키텍쳐와 관련된 설정들을 삭제하기 위해서 아래 명령어를 실행한다.
     ```
