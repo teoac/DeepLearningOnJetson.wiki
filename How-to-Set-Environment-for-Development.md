@@ -123,6 +123,28 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   Password: NGC에 가입하면 얻을 수 있는 API Key 입력
   ```
 
+## Docker 설치 폴더 이동
+[[참고사이트](http://dveamer.github.io/backend/DockerImageDirectory.html)]
+* Docker 프로세스 중지
+  ```
+  sudo service docker stop
+  ```
+* Docker 이미지나 컨테이너를 저장할 폴더 생성
+  ```
+  mkdir -p /home/USER/DOCKERFOLDER
+  ```
+* Docker 환경정보 파일 열기
+  ```
+  sudo gedit /etc/default/docker
+  ```
+* Docker_OPT 변경
+  ```
+  DOCKER_OPTS="-g /home/USER/DOCKERFOLDER"
+  ```
+* Docker 프로세스 시작
+  ```
+  sudo service docker start
+  ```
 
 ***
 # DIGITS 개발환경 구축 (도커 기반)
