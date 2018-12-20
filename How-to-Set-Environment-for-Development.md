@@ -144,6 +144,10 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   ```
   sudo docker run -it --runtime=nvidia --name tensorflow -v [Source Directory]:[Target Directory] -p 8888:8888 nvcr.io/nvidia/tensorflow:18.07-py3
   ```
+  * Tip!
+    * [Source Directory]에 `/home/USER/`를
+    * [Target Directory]에 `/workspace/`를
+    * 입력하면 자신의 폴더를 컨테이너에서도 자유롭게 이용할 수 있다.
 * 설치여부 확인
   * `python` 실행
   * 아래 명령어 코딩
