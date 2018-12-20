@@ -27,7 +27,7 @@
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
-sudo apt-get install nvidia-410
+sudo apt-get install nvidia-384
 ```
 
 ## Docker CE 설치
