@@ -130,6 +130,10 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   ```
   sudo docker run --runtime=nvidia --name digits -d -p 5000:5000 -v [Source Directory]:[Target Directory] nvcr.io/nvidia/digits:18.10
   ```
+* Tip!
+    * [Source Directory]에 `/home/USER/`를
+    * [Target Directory]에 `/workspace/`를
+    * 입력하면 자신의 폴더를 컨테이너에서도 자유롭게 이용할 수 있다.
 * 포트 5000으로 연결해놓았으므로 Chrome 등을 통해서 0.0.0.0:5000에 접속
 * 주요 명령어 정리
   ```
