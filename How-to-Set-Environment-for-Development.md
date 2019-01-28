@@ -202,7 +202,7 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
   sudo docker start tensorflow # 컨테이너 시작
   sudo docker exec tensorflow jupyter notebook --allow-root --ip 0.0.0.0 # Jupyter Notebook 바로 실행
   ```
-* matplotlib에서 한글 사용이 가능하도록 폴트 설정 [(참고사이트)(https://financedata.github.io/posts/matplotlib-hangul-for-ubuntu-linux.html)]
+* matplotlib에서 한글 사용이 가능하도록 폴트 설정 [[(참고사이트)](https://financedata.github.io/posts/matplotlib-hangul-for-ubuntu-linux.html)]
   ```
   sudo docker exec -it tensorflow bash # tensorflow 컨테이너로 들어가서 콘솔명령으로 설치할 수 있도록 함.
   apt-get install fontconfig
