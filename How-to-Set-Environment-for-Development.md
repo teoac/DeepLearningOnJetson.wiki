@@ -195,11 +195,21 @@ sudo docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
     jupyter notebook --allow-root --ip 0.0.0.0
     ```
   * 컨테이너 외부 브라우져에서 0.0.0.0:8888에 접속 또는 Pycharm 등을 이용해서 Jupyter Notebook 파일 만들어서 해당 서버주소 입력
+    
 * 주요 명령어 정리
   ```
   sudo docker stop tensorflow # 컨테이너 중지
   sudo docker start tensorflow # 컨테이너 시작
   sudo docker exec tensorflow jupyter notebook --allow-root --ip 0.0.0.0 # Jupyter Notebook 바로 실행
+  ```
+* matplotlib에서 한글 사용이 가능하도록 폴트 설정
+  ```
+  sudo docker exec -it tensorflow bash # tensorflow 컨테이너로 들어가서 콘솔명령으로 설치할 수 있도록 함.
+  apt-get install fontconfig
+  apt-get install fonts-nanum*
+  sudo fc-cache -fv
+  cp /usr/share/fonts/truetype/nanum/Nanum* /usr/local/lib/python3.5/dist-packages/matplotlib/mpl-data/fonts/ttf/
+  rm -rf /home/ubuntu/.cache/matplotlib/*
   ```
 
 ***
