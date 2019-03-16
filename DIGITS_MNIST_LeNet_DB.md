@@ -13,5 +13,6 @@
   python -m digits.download_data mnist /DIRECTORY
   ```
 
-* DIGITS GUI를 통해서 Datasets 구축화면으로 이동
+* DIGITS GUI >> Datasets 탭 >> New Dataset >> Classification 선택
 ![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wirk_images/DIGITS_MNIST_LeNet_Datasets01.png)
+
