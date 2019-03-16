@@ -15,3 +15,6 @@
 
 * 아래와 같이 입력하고 `Classify One`을 선택하여 학습된 결과를 확인한다.
 ![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wiki_images/DIGITS_MNIST_LeNet_Train05.png)
+
+* (결과 확인)
+![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wiki_images/DIGITS_MNIST_LeNet_Train06.png)
