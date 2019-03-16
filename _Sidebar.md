@@ -8,6 +8,7 @@
 
 # DIGITS 따라하기: MNIST+LeNet
 * [MNIST DB 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_MNIST_LeNet_DB)
+* [LeNet 학습](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_MNIST_LeNet_Train)
 
 
 # TrailNet 따라하기
