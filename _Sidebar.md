@@ -9,6 +9,7 @@
 # DIGITS 예제: MNIST+LeNet
 * [MNIST DB 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_MNIST_LeNet_DB)
 * [LeNet 학습](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_MNIST_LeNet_Train)
+* [NVIDIA 예제](https://docs.nvidia.com/deeplearning/digits/digits-container-getting-started/index.html#example1_mnist_tensorflow)
 
 
 # TrailNet 따라하기
