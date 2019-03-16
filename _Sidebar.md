@@ -7,7 +7,7 @@
 
 
 # DIGITS 따라하기: MNIST+LeNet
-* [MNIST DB 다운로드]()
+* [MNIST DB 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_MNIST_LeNet_DB)
 
 
 # TrailNet 따라하기
