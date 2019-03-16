@@ -1,3 +1,14 @@
-* MNIST 이미지(PNG) 파일 다운로드
-  * [학습용 이미지](https://pjreddie.com/media/files/mnist_train.tar.gz)
-  * [시험용 이미지](https://pjreddie.com/media/files/mnist_test.tar.gz)
+* [참고사이트](https://docs.nvidia.com/deeplearning/digits/digits-container-getting-started/index.html)
+
+***
+
+* DIGITS 도커 실행 후 명령어 입력 모드로 진입
+  ```
+  sudo docker start DIGITS_CONTAINER
+  sudo docker exec -it DIGITS_CONTAINER bash
+  ```
+* 이미지 파일 다운로드할 디렉토리`/DIRECTORY` 생성
+* 해당 디렉토리로 가서 아래 명령어 생성
+  ```
+  python -m digits.download_data mnist /DIRECTORY
+  ```
