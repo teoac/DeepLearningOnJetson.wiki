@@ -12,3 +12,6 @@
   ```
   python -m digits.download_data mnist /DIRECTORY
   ```
+
+* DIGITS GUI를 통해서 Datasets 구축화면으로 이동
+![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wirk_images/DIGITS_MNIST_LeNet_Datasets01.png)
