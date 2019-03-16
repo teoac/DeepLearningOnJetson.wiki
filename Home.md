@@ -10,6 +10,11 @@ DeepLearningOnJetson 위키에 오신 것을 환영합니다.
 * [Jetson TX2 개발을 위한 Jetpack 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/How-to-Set-Environment-for-Development#jetson-tx2-%EA%B0%9C%EB%B0%9C%EC%9D%84-%EC%9C%84%ED%95%9C-jetpack-%EC%84%A4%EC%B9%98)
 
 
+# DIGITS 예제: MNIST+LeNet
+* [MNIST DB 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_MNIST_LeNet_DB)
+* [LeNet 학습](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_MNIST_LeNet_Train)
+
+
 # TrailNet 따라하기
 * [Docker-engine 및 NVIDIA-docker v1.0 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
 * [redtail Docker 기반 Gazebo 시뮬레이션 환경 구성](https://github.com/teoac/DeepLearningOnJetson/wiki/Setup-Gazebo-SITL)
