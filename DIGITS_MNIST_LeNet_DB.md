@@ -21,3 +21,6 @@
 
 * 아래와 같은 화면이 나오며 DB 구축 중
 ![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wiki_images/DIGITS_MNIST_LeNet_Datasets03.png)
+
+* 다시 DIGITS GUI >> 'Datasets` 탭으로 이동하면 아래와 같이 DB가 구축되었음을 확인할 수 있음.
+![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wiki_images/DIGITS_MNIST_LeNet_Datasets04.png)
