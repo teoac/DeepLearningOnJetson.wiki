@@ -18,3 +18,6 @@
 
 * 아래와 같이 설정하고 `Create` 선택
 ![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wirk_images/DIGITS_MNIST_LeNet_Datasets02.png)
+
+* 아래와 같은 화면이 나오며 DB 구축 중
+![](https://github.com/teoac/DeepLearningOnJetson/blob/master/wirk_images/DIGITS_MNIST_LeNet_Datasets03.png)
