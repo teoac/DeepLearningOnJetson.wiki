@@ -13,7 +13,7 @@
 
 
 # DIGITS 예제: Udacity Driving
-* [DB 구축](https://github.com/teoac/DeepLearningOnJetson/blob/master/wiki_docs/DIGITS_UDACITY_DB.md)
+* [Udacity Driving DB 구축](https://github.com/teoac/DeepLearningOnJetson/wiki/DIGITS_UDACITY_DB)
 
 
 # TrailNet 따라하기
