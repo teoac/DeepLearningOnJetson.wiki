@@ -12,6 +12,10 @@
 * ([참고사이트: NVIDIA](https://docs.nvidia.com/deeplearning/digits/digits-container-getting-started/index.html#example1_mnist_tensorflow))
 
 
+# DIGITS 예제: Udacity Driving
+* [DB 구축](https://github.com/teoac/DeepLearningOnJetson/blob/master/wiki_docs/DIGITS_UDACITY_DB.md)
+
+
 # TrailNet 따라하기
 * [Docker-engine 및 NVIDIA-docker v1.0 설치](https://github.com/teoac/DeepLearningOnJetson/wiki/Install-Docker-engine)
 * [redtail Docker 기반 Gazebo 시뮬레이션 환경 구성](https://github.com/teoac/DeepLearningOnJetson/wiki/Setup-Gazebo-SITL)
